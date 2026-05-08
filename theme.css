@@ -108,13 +108,17 @@ select:focus-visible {
 
 /* ---- buttons (only solid primary-like) ---- */
 button:not([class*="outline"]):not([class*="ghost"]):not([class*="link"]):not([class*="text-"]),
-a[class*="bg-"]:where([class*="indigo"], [class*="blue"], [class*="primary"]) {
+a[class*="bg-"][class*="indigo"],
+a[class*="bg-"][class*="blue"],
+a[class*="bg-"][class*="primary"] {
     background-color: var(--ollama-dark-accent) !important;
     color: #fff !important;
     border-color: var(--ollama-dark-accent) !important;
 }
 button:not([class*="outline"]):not([class*="ghost"]):not([class*="link"]):not([class*="text-"]):hover,
-a[class*="bg-"]:where([class*="indigo"], [class*="blue"], [class*="primary"]):hover {
+a[class*="bg-"][class*="indigo"]:hover,
+a[class*="bg-"][class*="blue"]:hover,
+a[class*="bg-"][class*="primary"]:hover {
     background-color: var(--ollama-dark-accent-hover) !important;
 }
 
@@ -200,6 +204,13 @@ blockquote {
     background-color: var(--ollama-dark-border-light) !important;
 }
 
+.bg-neutral-400,
+.bg-neutral-500,
+.bg-neutral-600,
+.bg-neutral-700 {
+    background-color: var(--ollama-dark-bg-elevated) !important;
+}
+
 .bg-neutral-800 {
     background-color: var(--ollama-dark-bg-elevated) !important;
 }
@@ -216,6 +227,19 @@ blockquote {
 
 .bg-gray-100 {
     background-color: var(--ollama-dark-bg-secondary) !important;
+}
+
+.bg-gray-200,
+.bg-gray-300,
+.bg-gray-400 {
+    background-color: var(--ollama-dark-border-light) !important;
+}
+
+.bg-gray-500,
+.bg-gray-600,
+.bg-gray-700,
+.bg-gray-800 {
+    background-color: var(--ollama-dark-bg-elevated) !important;
 }
 
 .bg-gray-900 {
@@ -320,9 +344,65 @@ blockquote {
     color: var(--ollama-dark-text-secondary) !important;
 }
 
-img[alt][src]:not([srcset]) {
-    /* fixes logo visibility if it's a white-on-transparent png */
-    /* no-op — uncomment if needed:
-    filter: brightness(0.9);
-    */
+header img[alt="Ollama"],
+img[alt="Ollama"][src]:not([srcset]) {
+    filter: invert(1);
+}
+
+img:not(header img[alt="Ollama"]):not(svg):not([aria-hidden]) {
+    filter: brightness(0.8);
+    transition: filter 0.25s ease;
+}
+
+img:not(header img[alt="Ollama"]):not(svg):not([aria-hidden]):hover {
+    filter: brightness(1);
+}
+
+.bg-\[\#ddf4ff\],
+.bg-\[\#ddf4ff\]\/10,
+.bg-\[\#ddf4ff\]\/20 {
+    background-color: var(--ollama-dark-code-bg) !important;
+}
+
+.bg-\[\#eef2ff\] {
+    background-color: var(--ollama-dark-bg-tertiary) !important;
+}
+
+.bg-\[\#f0fdf4\],
+.bg-\[\#f0fff4\] {
+    background-color: rgba(74, 222, 128, 0.1) !important;
+}
+
+.bg-\[\#fef2f2\] {
+    background-color: rgba(248, 113, 113, 0.1) !important;
+}
+
+.bg-\[\#fefce8\] {
+    background-color: rgba(250, 204, 21, 0.1) !important;
+}
+
+.bg-\[\#f5f3ff\] {
+    background-color: var(--ollama-dark-bg-tertiary) !important;
+}
+
+.bg-\[\#f8fafc\] {
+    background-color: var(--ollama-dark-bg-secondary) !important;
+}
+
+.bg-\[\#e8f5e9\] {
+    background-color: rgba(74, 222, 128, 0.1) !important;
+}
+
+.bg-\[\#e3f2fd\] {
+    background-color: var(--ollama-dark-code-bg) !important;
+}
+
+.bg-\[\#f3e5f5\] {
+    background-color: rgba(168, 85, 247, 0.1) !important;
+}
+
+.text-blue-600,
+.text-blue-700,
+.text-blue-800 {
+    color: #67e8f9 !important;
 }
