@@ -1,0 +1,13 @@
+# Screenshots
+*.png
+
+# Configs
+*.yml
+
+# OS
+Thumbs.db
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
