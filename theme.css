@@ -184,8 +184,7 @@ blockquote {
 
 /* ---- Tailwind bg classes ---- */
 .bg-black,
-.bg-black\/10,
-.bg-black\/5 {
+.bg-black\/10 {
     background-color: var(--ollama-dark-bg) !important;
 }
 
@@ -422,6 +421,14 @@ a[href^="https://docs.ollama.com"],
 body [class*="docs"] header,
 [class*="flex"][class*="justify-between"]:has(img[alt*="logo"]) {
     background-color: transparent !important;
+}
+
+#searchIcon {
+    background-color: transparent !important;
+}
+
+.bg-black\/5 {
+    background-color: rgba(255, 255, 255, 0.05) !important;
 }
 
 html.light {
