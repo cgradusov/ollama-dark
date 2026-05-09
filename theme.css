@@ -9,17 +9,17 @@
 ==/UserStyle== */
 
 :root {
-    --ollama-dark-bg: #0a0a0a;
-    --ollama-dark-bg-secondary: #141414;
-    --ollama-dark-bg-tertiary: #1e1e1e;
-    --ollama-dark-bg-elevated: #282828;
-    --ollama-dark-text: #e4e4e7;
-    --ollama-dark-text-secondary: #a1a1aa;
-    --ollama-dark-border: #333333;
-    --ollama-dark-border-light: #2a2a2a;
-    --ollama-dark-accent: #818cf8;
-    --ollama-dark-accent-hover: #6366f1;
-    --ollama-dark-code-bg: #1a1a2e;
+    --ollama-dark-bg: #000000;
+    --ollama-dark-bg-secondary: #0a0a0a;
+    --ollama-dark-bg-tertiary: #161616;
+    --ollama-dark-bg-elevated: #252525;
+    --ollama-dark-text: #dedede;
+    --ollama-dark-text-secondary: #9e9e9e;
+    --ollama-dark-border: #252525;
+    --ollama-dark-border-light: #1e1e1e;
+    --ollama-dark-accent: #b5b5b5;
+    --ollama-dark-accent-hover: #dedede;
+    --ollama-dark-code-bg: #161616;
 }
 
 html {
@@ -417,4 +417,18 @@ img[src*="/public/openai"] {
 .text-blue-700,
 .text-blue-800 {
     color: #67e8f9 !important;
+}
+
+a[href^="https://docs.ollama.com"],
+body [class*="docs"] header,
+[class*="flex"][class*="justify-between"]:has(img[alt*="logo"]) {
+    background-color: transparent !important;
+}
+
+html.light {
+    color-scheme: dark;
+}
+html.light body {
+    background-color: var(--ollama-dark-bg) !important;
+    color: var(--ollama-dark-text) !important;
 }
