@@ -23,5 +23,9 @@ Alternatively, copy the contents of `theme.css` into a new Stylus style manually
 - Homepage (`/`)
 - Model search (`/search`)
 - Individual model pages (e.g. `/library/qwen3.5`)
-- Documentation and blog
-- Pricing and sign-in pages
+- Documentation (`docs.ollama.com`)
+- Blog and pricing
+
+## License
+
+[GPLv3](LICENSE)
