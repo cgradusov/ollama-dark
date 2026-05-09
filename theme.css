@@ -8,8 +8,6 @@
 @match          https://docs.ollama.com/*
 ==/UserStyle== */
 
-@-moz-document domain("ollama.com"), domain("docs.ollama.com") {
-
 :root {
     --ollama-dark-bg: #0a0a0a;
     --ollama-dark-bg-secondary: #141414;
@@ -419,6 +417,4 @@ img[src*="/public/openai"] {
 .text-blue-700,
 .text-blue-800 {
     color: #67e8f9 !important;
-}
-
 }
