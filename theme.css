@@ -351,12 +351,12 @@ img[alt="Ollama"][src]:not([srcset]) {
     filter: invert(1);
 }
 
-img:not(header img[alt="Ollama"]):not(svg):not([aria-hidden]):not([src*="/public/claude"]):not([src*="/public/openclaw"]):not([src*="/public/hermes"]):not([src*="/public/opencode"]):not([src*="/public/openai"]) {
+img:not(header img):not(svg):not([aria-hidden]):not([src*="/public/claude"]):not([src*="/public/openclaw"]):not([src*="/public/hermes"]):not([src*="/public/opencode"]):not([src*="/public/openai"]) {
     filter: brightness(0.8);
     transition: filter 0.25s ease;
 }
 
-img:not(header img[alt="Ollama"]):not(svg):not([aria-hidden]):not([src*="/public/claude"]):not([src*="/public/openclaw"]):not([src*="/public/hermes"]):not([src*="/public/opencode"]):not([src*="/public/openai"]):hover {
+img:not(header img):not(svg):not([aria-hidden]):not([src*="/public/claude"]):not([src*="/public/openclaw"]):not([src*="/public/hermes"]):not([src*="/public/opencode"]):not([src*="/public/openai"]):hover {
     filter: brightness(1);
 }
 
