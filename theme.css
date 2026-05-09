@@ -349,13 +349,23 @@ img[alt="Ollama"][src]:not([srcset]) {
     filter: invert(1);
 }
 
-img:not(header img[alt="Ollama"]):not(svg):not([aria-hidden]) {
+img:not(header img[alt="Ollama"]):not(svg):not([aria-hidden]):not([src*="/public/claude"]):not([src*="/public/openclaw"]):not([src*="/public/hermes"]):not([src*="/public/opencode"]):not([src*="/public/openai"]) {
     filter: brightness(0.8);
     transition: filter 0.25s ease;
 }
 
-img:not(header img[alt="Ollama"]):not(svg):not([aria-hidden]):hover {
+img:not(header img[alt="Ollama"]):not(svg):not([aria-hidden]):not([src*="/public/claude"]):not([src*="/public/openclaw"]):not([src*="/public/hermes"]):not([src*="/public/opencode"]):not([src*="/public/openai"]):hover {
     filter: brightness(1);
+}
+
+img[src*="/public/claude"],
+img[src*="/public/openclaw"],
+img[src*="/public/hermes"],
+img[src*="/public/opencode"],
+img[src*="/public/openai"] {
+    border-radius: 50%;
+    background-color: var(--ollama-dark-bg-elevated);
+    padding: 6px;
 }
 
 .bg-\[\#ddf4ff\],
