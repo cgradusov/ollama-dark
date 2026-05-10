@@ -5,7 +5,6 @@
 @description    Dark theme for ollama.com
 @author         You
 @match          https://ollama.com/*
-@match          https://docs.ollama.com/*
 ==/UserStyle== */
 
 :root {
