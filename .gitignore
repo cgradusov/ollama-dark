@@ -1,5 +1,6 @@
-# Screenshots
+# Screenshots (allow only the curated ones in /screenshots)
 *.png
+!screenshots/*.png
 
 # Configs
 *.yml
@@ -14,3 +15,6 @@ Thumbs.db
 # IDE
 .vscode/
 .idea/
+
+# Personal release notes
+PUBLISH.md
